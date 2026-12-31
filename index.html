@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;600&display=swap" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <audio id="player" autoplay preload="auto" hidden></audio>
+    <!-- 星空html -->
+    <!-- <div> -->
+    <div class="container2">
+      <div class="content">
+        <canvas id="universe"></canvas>
+      </div>
+    </div>
+    <!-- </div> -->
+    <div class="title">
+      <!-- EDIT HERE -->
+      <div class="message">
+      <h3 class="STARDUST1">2026</h3>
+      <h1 class="STARDUST2">DC &amp; NY</h1>
+      <h3 class="STARDUST3">L O V E <strong>❤</strong> Y O U</h3>
+      </div>
+      <div class="heart-stage">
+        <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+          <clipPath id="heart-shape" clipPathUnits="objectBoundingBox">
+            <path transform="scale(0.00238095238)" d="M210 38 A122 122 0 0 1 382 210 L210 382 L38 210 A122 122 0 0 1 210 38Z"/>
+          </clipPath>
+        </svg>
+        <div class="img" tabindex="0" aria-label="Chạm hoặc rê chuột để xem ảnh">
+          <img src="./image/IMG_3632.JPG" alt="JUNO_OKYO" draggable="false" />
+          <canvas id="heart-cover" width="420" height="420" aria-hidden="true"></canvas>
+        </div>
+        <canvas id="pinkboard" width="500" height="500" aria-hidden="true"></canvas>
+      </div>
+    </div>
+
+    <div class="photo-tools">
+      <button id="edit-photo" type="button">Căn ảnh</button>
+      <div id="photo-controls" hidden>
+        <label>Thu phóng <input id="photo-zoom" type="range" min="1" max="3" step="0.01" value="1"></label>
+        <button id="reset-photo" type="button">Đặt lại</button>
+        <button id="cancel-photo" type="button">Hủy</button>
+        <button id="save-photo" type="button">Lưu</button>
+      </div>
+      <small role="status"></small>
+    </div>
+    <script src="playlist/tracks.js"></script>
+    <script src="js/music.js"></script>
+    <script src="js/photo.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/particle.js"></script>
+    <script src="js/universe.js"></script>
+  </body>
+</html>

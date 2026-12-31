@@ -1,0 +1,61 @@
+.music {
+  position: fixed;
+  top: max(10px, env(safe-area-inset-top));
+  left: max(12px, env(safe-area-inset-left));
+  z-index: 10003;
+  color: #fff2fa;
+  font: 14px/1.4 system-ui, sans-serif;
+  color-scheme: dark;
+}
+
+.music summary, .music button {
+  background: #28162df5;
+  border: 1px solid #ffb3db66;
+  border-radius: 22px;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+  padding: 8px 12px;
+}
+
+.music summary {
+  list-style: none;
+  width: fit-content;
+}
+.music summary::-webkit-details-marker { display: none; }
+.music[open] summary { display: none; }
+.music section {
+  box-sizing: border-box;
+  width: min(344px, 92vw);
+  max-height: 90vh;
+  max-height: 90dvh;
+  overflow: auto;
+  padding: 14px;
+  background: linear-gradient(145deg, #381933fa, #130f24fa);
+  border: 1px solid #ffb3db66;
+  border-radius: 20px;
+  box-shadow: 0 10px 32px #0006;
+}
+.music-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.music button:disabled { opacity: .45; cursor: default; }
+.music button:enabled:hover, .music button[aria-current="true"], #add-tracks {
+  background: #a32368;
+}
+.music audio { width: 100%; margin-bottom: 8px; }
+.music small { color: #edcadd; }
+#track-name { margin: 8px 0; color: #ffb4dc; overflow-wrap: anywhere; }
+#track-list { padding-left: 24px; max-height: 32vh; overflow: auto; }
+#track-list button {
+  width: 100%;
+  text-align: left;
+  border: none;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+  margin-bottom: 3px;
+}
